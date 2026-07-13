@@ -1,0 +1,184 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="Психолог Иван Костин">
+<meta property="og:title" content="{{ page.title }}">
+<meta property="og:description" content="{{ page.description }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/images/og-image.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title }}">
+<meta name="twitter:description" content="{{ page.description }}">
+<meta name="twitter:image" content="{{ '/assets/images/og-image.jpg' | absolute_url }}">
+
+<!-- Верификация — PLACEHOLDER -->
+<meta name="yandex-verification" content="XXXXXXXX">
+<meta name="google-site-verification" content="XXXXXXXX">
+
+<!-- Schema.org: Person (все страницы) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Иван Костин",
+  "jobTitle": "Психолог, психотерапевт",
+  "description": "Психолог и неклинический психотерапевт. Индивидуальная психотерапия онлайн.",
+  "url": "https://ivankostin.ru",
+  "sameAs": ["https://t.me/backup_psy"],
+  "knowsLanguage": ["ru"],
+  "hasCredential": [
+    {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Высшее психологическое образование",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "МГПУ, Москва"
+      },
+      "dateCreated": "2008"
+    }
+  ],
+  "alumniOf": {
+    "@type": "EducationalOrganization",
+    "name": "МГПУ, Москва"
+  }
+}
+</script>
+
+{% if page.schema_service %}
+<!-- Schema.org: ProfessionalService (страница Услуги) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Индивидуальная психотерапия онлайн — Иван Костин",
+  "description": "Индивидуальная психотерапия онлайн. Психодраматический подход. Работа с выгоранием, тревогой, депрессивными состояниями.",
+  "provider": { "@type": "Person", "name": "Иван Костин" },
+  "serviceType": "Психотерапия",
+  "areaServed": { "@type": "GeoShape", "name": "Онлайн — Россия, СНГ, русскоязычная диаспора" },
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceType": "Онлайн",
+    "serviceUrl": "https://t.me/backup_psy"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "10000",
+    "priceCurrency": "RUB",
+    "description": "Одна сессия — 55 минут, видеозвонок",
+    "availability": "https://schema.org/OnlineOnly"
+  },
+  "url": "https://ivankostin.ru/services"
+}
+</script>
+{% endif %}
+
+{% if page.schema_faq %}
+<!-- Schema.org: FAQPage (страница Обо мне) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Чем занимается психиатр?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Психиатр — врачебная специальность. Его задача — диагностика и лечение психических, эмоциональных и поведенческих расстройств. Только психиатр может назначать медикаментозное лечение. При этом психиатр не занимается разрешением конфликтов или восстановлением самооценки пациентов."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем занимается психолог?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Психолог — гуманитарная специальность. Психолог не врач, даже если он называется «клинический психолог». Работает со здоровыми людьми, основной фокус — решение конкретных проблем. Обычно это краткосрочная работа за 7–10 сессий."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем занимается психотерапевт?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Психотерапевт может быть как врачом, так и психологом с дополнительным образованием. Психотерапия делится на клиническую (врачи-психиатры) и неклиническую (психологи). Работает глубже и дольше, чем психолог."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Что такое неклиническая психотерапия?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Неклиническая психотерапия — это психотерапия, которую проводят психологи (не врачи) с дополнительным образованием в психотерапевтическом подходе. Методы делятся на гуманистические (гештальт-терапия, экзистенциальная психотерапия) и директивные (КПТ, ДПДГ)."
+      }
+    }
+  ]
+}
+</script>
+{% endif %}
+
+{% if page.breadcrumb_title %}
+<!-- Schema.org: BreadcrumbList -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Главная",
+      "item": "https://ivankostin.ru/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "{{ page.breadcrumb_title }}",
+      "item": "{{ page.url | absolute_url }}"
+    }
+  ]
+}
+</script>
+{% endif %}
+
+<!-- Яндекс.Метрика — PLACEHOLDER -->
+{% if jekyll.environment == "production" %}
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();
+   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+   ym(XXXXXXXX, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/XXXXXXXX" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+
+<!-- Google Analytics 4 — PLACEHOLDER -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXX');
+</script>
+{% endif %}
+
+<!-- Шрифты -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+
+<!-- Favicon — PLACEHOLDER -->
+<link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}">

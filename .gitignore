@@ -1,0 +1,12 @@
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+node_modules/
+
+# Исходные материалы — не для публичного репозитория
+передача_тексты_сайта_v5.1.docx
+Макеты Страниц/
+Photo_Ivan/
+.DS_Store

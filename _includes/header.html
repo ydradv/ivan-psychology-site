@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="{{ '/' | relative_url }}" class="site-logo">Иван Костин</a>
+    <button class="nav-toggle" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} class="active"{% endif %}>Главная</a>
+      <a href="{{ '/about' | relative_url }}"{% if page.url contains '/about' %} class="active"{% endif %}>Обо мне</a>
+      <a href="{{ '/services' | relative_url }}"{% if page.url contains '/services' %} class="active"{% endif %}>Услуги</a>
+      <a href="{{ '/contacts' | relative_url }}"{% if page.url contains '/contacts' %} class="active"{% endif %}>Контакты</a>
+    </nav>
+  </div>
+</header>

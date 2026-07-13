@@ -1,0 +1,45 @@
+title: "Психолог Иван Костин"
+description: "Психотерапия онлайн для тех, кто привык справляться сам. Выгорание, тревога, депрессия. Конфиденциально."
+author:
+  name: "Иван Костин"
+  email: "ivan.kostin.ne@gmail.com"
+
+url: "https://ivankostin.ru"
+baseurl: ""
+
+lang: ru
+
+# Плагины
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-include-cache
+
+# URL без .html
+permalink: pretty
+
+# Markdown
+markdown: kramdown
+highlighter: rouge
+
+# Не включать в сборку
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
+  - node_modules/
+  - .github/
+  - "Макеты Страниц/"
+  - "передача_тексты_сайта_v5.1.docx"
+  - "seo-guide-for-developer.md"
+  - CLAUDE.md
+  - "*.docx"
+  - "Photo_Ivan/"
+  - LOCAL_SETUP.md
+
+# Не генерировать feed для постов (блога нет)
+feed:
+  disable_in_development: false
+  posts_limit: 0

@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /assets/
+Disallow: /404.html
+
+Sitemap: https://ivankostin.ru/sitemap.xml
+
+User-agent: Yandex
+Allow: /
+Disallow: /assets/
+Disallow: /404.html
+Host: https://ivankostin.ru
